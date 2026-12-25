@@ -17,7 +17,7 @@ import pytest
 
 import stateskol.poisson as poisson_module
 from exact_poisson import exact, rel_err
-from stateskol.distributions.poisson import Poisson, ParameterError, DomainError
+from stateskol.poisson import Poisson, ParameterError, DomainError
 
 EPS = 2.0 ** -52
 
