@@ -15,7 +15,7 @@ from fractions import Fraction
 
 import pytest
 
-import stateskol.distributions.poisson as poisson_module
+import stateskol.poisson as poisson_module
 from exact_poisson import exact, rel_err
 from stateskol.distributions.poisson import Poisson, ParameterError, DomainError
 
